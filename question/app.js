@@ -92,17 +92,9 @@ sayWorld();
 // Q7 メソッド
 // ・Q3 で定義した変数 user に '2000-09-27'を値とする birthday プロパティを追加してください。
 // ・Q3 で定義した変数 user に Hello！とコンソールに出力するメソッド sayHello を追加し、実行してください。
-
- user = {
-  name: 'John',
-  age: 26,
-  bloodType: 'A',
-  favorite: 'card',
-  birthday: '2000-09-27',
-  sayHello: function() {
-    console.log('Hello!');
-  }
-};
+user.birthday = '2000-09-27';
+user.sayHello = function() {
+  console.log('Hello!');}
 
 user.sayHello();
 
@@ -215,11 +207,11 @@ setTimeout(callback, 3000)
 
 let num = 18;
 
-if (num > 10) {
+if (num > 0) {
   console.log(num + 'is greater than 0');
 } else if (num < 0) {
   console.log(num + 'is less than 0');
-} else if (num == 0 ) {
+} else if (num === 0 ) {
   console.log(num + 'is 0');
 }
 
